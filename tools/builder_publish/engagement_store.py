@@ -1,8 +1,8 @@
 """Local storage for the daily engagement log and badge history.
 
-Everything lives under ``~/.aws-builder-publish/engagement/``, outside the git
-repository, because the repository is public and these files describe your own
-activity. Nothing here talks to Builder Center or AWS.
+Everything lives under ``output/engagement/`` in the project folder. ``output/``
+is gitignored, because the repository is public and these files describe your
+own activity. Nothing here talks to Builder Center or AWS.
 
 Files:
     log/YYYY-MM-DD.json   which actions you recorded that day
@@ -26,7 +26,7 @@ __all__ = [
     "last_snapshot_date",
 ]
 
-DATA_DIR = Path.home() / ".aws-builder-publish" / "engagement"
+DATA_DIR = Path(__file__).resolve().parents[2] / "output" / "engagement"
 
 # What a day of engagement can contain. "visit" and "publish" are usually
 # recorded by the tools themselves; like, comment, reply and vote are always

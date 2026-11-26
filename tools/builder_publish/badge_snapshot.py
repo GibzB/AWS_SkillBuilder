@@ -4,7 +4,7 @@
 Opens your profile Badges tab with your saved login, opens each not-yet-earned
 badge's popup to read its progress ("18 / 30 days"), then:
 
-* appends the snapshot to ~/.aws-builder-publish/engagement/badge_history.jsonl,
+* appends the snapshot to output/engagement/badge_history.jsonl,
 * rewrites docs/badge-dashboard.md (progress bars, estimated dates, changes),
 * records today's "visit", because a signed-in page load is a real visit.
 

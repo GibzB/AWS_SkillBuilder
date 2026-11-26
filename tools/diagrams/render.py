@@ -3,7 +3,7 @@
 
 LOCAL tool. Reads ``diagram_json`` from the campaign table (or ``--spec FILE``)
 and writes ``day-NN.drawio`` and ``day-NN.png`` under
-``~/.aws-builder-publish/diagrams/`` (outside the repo). No browser, no
+``output/diagrams/`` in the project folder (gitignored). No browser, no
 publishing.
 
     python tools/diagrams/render.py --campaign aws-news-30 --day 3
@@ -31,7 +31,7 @@ from diagrams.drawio_builder import build_xml  # noqa: E402
 from diagrams.export_png import ExportResult, export_png  # noqa: E402
 
 REGION = "eu-west-1"
-OUT_DIR = Path.home() / ".aws-builder-publish" / "diagrams"
+OUT_DIR = Path(__file__).resolve().parents[2] / "output" / "diagrams"
 
 
 @dataclass(frozen=True)

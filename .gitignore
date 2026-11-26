@@ -52,3 +52,5 @@ tools/builder_publish/wish_form.png
 # Promote a trimmed, redacted copy by hand if you want it as a test fixture.
 tests/fixtures/*_real.*
 .aws-builder-publish/
+# Generated diagrams, engagement log, badge history and reading list.
+output/

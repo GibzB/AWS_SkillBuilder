@@ -2,7 +2,7 @@
 """Daily reading list (READ-ONLY): recent Builder Center items worth your time.
 
 Loads the home feed once with your saved login, scrolls to render more cards,
-and writes up to 15 links to ~/.aws-builder-publish/engagement/reading_list.md.
+and writes up to 15 links to output/engagement/reading_list.md.
 You open them, read them, and like or comment only on what genuinely earned it.
 
 This module never clicks anything: it only scrolls and reads the page. It has no

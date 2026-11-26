@@ -40,7 +40,7 @@ Enter. It then:
 
 1. reads the progress of every badge you have not earned yet (once per day),
 2. rewrites `docs/badge-dashboard.md`,
-3. writes a reading list to `~/.aws-builder-publish/engagement/reading_list.md`,
+3. writes a reading list to `output/engagement/reading_list.md`,
 4. prints today's status: what is open, which streaks are at risk, the focus.
 
 If Builder Center throttles profile lookups, the routine stops, saves nothing
@@ -86,8 +86,9 @@ counts either way.
 | What | Where | In git? |
 |---|---|---|
 | Badge dashboard (progress numbers only) | `docs/badge-dashboard.md` | yes |
-| Snapshot history, daily log, reading list | `~/.aws-builder-publish/engagement/` | no, it is outside the repo |
-| Browser login | `~/.aws-builder-publish/chrome-profile` | no |
+| Snapshot history, daily log, reading list | `output/engagement/` | no, `output/` is gitignored |
+| Diagrams (`.drawio` and `.png`) | `output/diagrams/` | no, `output/` is gitignored |
+| Browser login | `~/.aws-builder-publish/chrome-profile` | no, it stays outside the repo because it holds your session |
 
 ## The pieces
 
