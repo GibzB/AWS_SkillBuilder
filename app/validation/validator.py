@@ -569,13 +569,15 @@ class ContentValidator:
                 )
             )
         if _copies_source(source.description_text, article.body_markdown):
+            copied_phrases = _find_copied_phrases(source.description_text, article.body_markdown)
+            examples = "; ".join(f'"{phrase}"' for phrase in copied_phrases[:3])
             violations.append(
                 ValidationViolation(
                     "COPIED_FROM_SOURCE",
                     "body_markdown",
                     f"the body copies {COPY_WINDOW_WORDS} or more consecutive "
                     "words from the announcement; rewrite that part in your "
-                    "own words",
+                    f"own words. Copied phrases: {examples}",
                 )
             )
 
@@ -702,15 +704,43 @@ def _words(text: str) -> list[str]:
 def _copies_source(source: str, body: str) -> bool:
     """True when ``COPY_WINDOW_WORDS`` consecutive words of ``source`` appear
     verbatim, in order, in ``body`` (case and punctuation ignored)."""
+    return _find_copied_phrases(source, body) != []
+
+
+def _find_copied_phrases(source: str, body: str) -> list[str]:
+    """Return all phrases where ``COPY_WINDOW_WORDS`` consecutive words of
+    ``source`` appear verbatim in ``body`` (case and punctuation ignored).
+    
+    Returns the actual copied text segments from the body, up to 3 examples,
+    each at most 100 characters. Used by repair to tell the model exactly what
+    was copied."""
     source_words = _words(source)
     body_words = _words(body)
     n = COPY_WINDOW_WORDS
     if len(source_words) < n or len(body_words) < n:
-        return False
-    grams = {tuple(source_words[i : i + n]) for i in range(len(source_words) - n + 1)}
-    return any(
-        tuple(body_words[i : i + n]) in grams for i in range(len(body_words) - n + 1)
-    )
+        return []
+    
+    # Build set of n-grams from source
+    source_grams = {tuple(source_words[i : i + n]) for i in range(len(source_words) - n + 1)}
+    
+    # Find matching n-grams in body and extract the actual phrases
+    copied_phrases: list[str] = []
+    seen_grams: set[tuple[str, ...]] = set()
+    
+    for i in range(len(body_words) - n + 1):
+        gram = tuple(body_words[i : i + n])
+        if gram in source_grams and gram not in seen_grams:
+            seen_grams.add(gram)
+            # Reconstruct a phrase from the words, with spaces
+            phrase = " ".join(gram)
+            # Capitalize first word to make it more readable
+            if phrase:
+                phrase = phrase[0].upper() + phrase[1:] if len(phrase) > 1 else phrase.upper()
+            copied_phrases.append(phrase[:100])  # Cap at 100 chars
+            if len(copied_phrases) >= 3:
+                break
+    
+    return copied_phrases
 
 
 def _regional_section_links(body: str) -> list[str]:

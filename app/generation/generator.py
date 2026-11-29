@@ -187,10 +187,23 @@ class ContentGenerator:
             f"\n---DIAGRAM---\n{draft.diagram_json}" if draft.diagram_json else ""
         )
         issues = "\n".join(f"- {problem}" for problem in problems)
+        
+        # Add specific guidance for copy violations
+        copy_guidance = ""
+        if any("Copied phrases:" in p for p in problems):
+            copy_guidance = (
+                "\n\nIMPORTANT: The validation detected copied text. These exact "
+                "phrases repeat the announcement word-for-word. You MUST rewrite "
+                "each copied phrase using completely different vocabulary and "
+                "sentence structure. Do not keep any run of 8+ consecutive words "
+                "from the announcement. Paraphrase the meaning, do not echo the "
+                "wording.\n"
+            )
+        
         revision = (
             "\n\n# Revision required\n\n"
             "Your previous draft (between the markers below) failed these "
-            f"automated checks:\n{issues}\n\n"
+            f"automated checks:\n{issues}{copy_guidance}\n\n"
             "Fix every problem. If an AWS CLI command is invalid, replace it with "
             "a different command you are sure is correct, including every "
             "required option, rather than guessing flags. Keep everything that "
