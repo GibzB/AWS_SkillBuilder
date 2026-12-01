@@ -2,7 +2,7 @@
 
 Campaign: `aws-news-30` ("30 Days of AWS News")
 
-> 🔥 **Current posting streak: Day 5** — keep publishing consecutive days to extend the chain.
+> 🔥 **Current posting streak: Day 1** — keep publishing consecutive days to extend the chain.
 
 Three stages per day:
 
@@ -33,7 +33,7 @@ scripts/run.sh publish --news --week N --auto-tags
 | 3 | News day 3 | ⬜ | ✅ | ✅ | 🔥 3 | ELB, Envoy |
 | 4 | News day 4 | ⬜ | ✅ | ✅ | 🔥 4 | RDS, PostgreSQL |
 | 5 | News day 5 | ⬜ | ✅ | ⬜ | · broken | |
-| 6 | News day 6 | ⬜ | ⬜ | ⬜ | · broken | |
+| 6 | News day 6 | ⬜ | ✅ | ✅ | 🔥 1 | |
 | 7 | News day 7 | ⬜ | ⬜ | ⬜ | · broken | |
 | 8 | News day 8 | ⬜ | ⬜ | ⬜ | · broken | |
 | 9 | News day 9 | ⬜ | ⬜ | ⬜ | · broken | |

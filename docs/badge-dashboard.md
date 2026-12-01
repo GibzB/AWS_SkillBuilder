@@ -1,41 +1,40 @@
 # Builder Center badge dashboard
 
-Updated 2026-11-27 by `tools/builder_publish/badge_snapshot.py`. Do not edit by hand; it is rewritten on every snapshot.
+Updated 2026-11-30 by `tools/builder_publish/badge_snapshot.py`. Do not edit by hand; it is rewritten on every snapshot.
 
-**11 earned, 10 to go** (21 total).
+**12 earned, 9 to go** (21 total).
 
 ## Today's priorities
 
-1. **30-Day Visit Streak** (visit): 25/30 days; keep the chain unbroken (5 days to go)
-2. **4-Week Wish Vote Streak** (vote): 3/4 weeks; keep the chain unbroken (7 days to go)
-3. **30-Day Like Streak** (like): 20/30 days; keep the chain unbroken (10 days to go)
+1. **30-Day Visit Streak** (visit): 28/30 days; keep the chain unbroken (2 days to go)
+2. **30-Day Like Streak** (like): 22/30 days; keep the chain unbroken (8 days to go)
+3. **30-Day Comment Streak** (comment): 12/30 days; keep the chain unbroken (18 days to go)
 
 ## Changes since the last snapshot
 
-- progress: **30-Day Visit Streak** 24/30 days -> 25/30 days
-- progress: **30-Day Like Streak** 19/30 days -> 20/30 days
-- progress: **30-Day Comment Streak** 9/30 days -> 10/30 days
-- progress: **90-Day Visit Streak** 24/90 days -> 25/90 days
-- progress: **90-Day Like Streak** 19/90 days -> 20/90 days
-- progress: **90-Day Comment Streak** 9/90 days -> 10/90 days
+- earned: **4-Week Wish Vote Streak** 3/4 weeks -> earned
+- progress: **30-Day Like Streak** 21/30 days -> 22/30 days
+- progress: **30-Day Comment Streak** 11/30 days -> 12/30 days
+- progress: **90-Day Like Streak** 21/90 days -> 22/90 days
+- progress: **90-Day Comment Streak** 11/90 days -> 12/90 days
 
 ## Still to earn
 
 | Badge | Needs | Progress | Estimated finish |
 |---|---|---|---|
-| 30-Day Visit Streak | visit daily | ########-- 83% 25/30 days | 2026-12-02 |
-| 4-Week Wish Vote Streak | vote on a wish weekly | ########-- 75% 3/4 weeks | 2026-12-04 |
+| 30-Day Visit Streak | visit daily | #########- 93% 28/30 days | 2026-12-02 |
+| Conversation Starter | other people must react | #########- 90% 9/10 | depends on others |
+| 30-Day Like Streak | like something daily | #######--- 73% 22/30 days | 2026-12-08 |
 | Idea Influencer | other people must react | #######--- 70% 7/10 | depends on others |
-| Conversation Starter | other people must react | #######--- 70% 7/10 | depends on others |
-| 30-Day Like Streak | like something daily | #######--- 67% 20/30 days | 2026-12-07 |
-| 30-Day Comment Streak | comment daily | ###------- 33% 10/30 days | 2026-12-17 |
-| 90-Day Visit Streak | visit daily | ###------- 28% 25/90 days | 2027-01-31 |
-| 90-Day Like Streak | like something daily | ##-------- 22% 20/90 days | 2027-02-05 |
-| 90-Day Comment Streak | comment daily | #--------- 11% 10/90 days | 2027-02-15 |
+| 30-Day Comment Streak | comment daily | ####------ 40% 12/30 days | 2026-12-18 |
+| 90-Day Visit Streak | visit daily | ###------- 31% 28/90 days | 2027-01-31 |
+| 90-Day Like Streak | like something daily | ##-------- 24% 22/90 days | 2027-02-06 |
+| 90-Day Comment Streak | comment daily | #--------- 13% 12/90 days | 2027-02-16 |
 | Meaningful Contributor | other people must react | ---------- 0% 0/5 | depends on others |
 
 ## Earned
 
+- 4-Week Wish Vote Streak
 - 7-Day Comment Streak
 - 4-Week Article Publishing Streak
 - 7-Day Like Streak
